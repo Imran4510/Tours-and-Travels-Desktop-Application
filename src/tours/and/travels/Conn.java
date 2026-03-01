@@ -9,7 +9,7 @@ public class Conn {
     Conn(){
         try{
             Class.forName("com.mysql.cj.jdbc.Driver");
-            c=DriverManager.getConnection("jdbc:mysql://localhost:3306/travelmanagementsystem","root","#Barcelona10");
+            c=DriverManager.getConnection("jdbc:mysql://localhost:3306/travelmanagementsystem","root","your_pass");
             s=c.createStatement();
         }catch(Exception e){
             e.printStackTrace();
